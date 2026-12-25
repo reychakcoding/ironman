@@ -1,3 +1,4 @@
+Important: It does have 4 manifold edges, but I was told that is ok as long as repairing doesn't completely explode it(which it doesn't on my end)
 Hey everyone!
 These are a model of Yeezy slides! 
 I created them for Half Life by Hack Club.
